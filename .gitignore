@@ -1,0 +1,6 @@
+docker.env
+.env
+
+db-env/mysql/data
+db-env/phpmyadmin/data
+db-env/docker.env
